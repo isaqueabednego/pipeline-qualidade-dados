@@ -1,4 +1,5 @@
 # Pipeline de Ingestão e Qualidade de Dados (Python & SQL)
+![CI Status](https://github.com/isaqueabednego/pipeline-qualidade-dados/actions/workflows/ci.yml/badge.svg)
 
 Pipeline ETL modular construído em Python puro e SQLite para ingestão diária de clientes (CSV) e pedidos (JSON), aplicando validação de domínio orientada a objetos, quarentena de registros corrompidos e carga idempotente.
 
